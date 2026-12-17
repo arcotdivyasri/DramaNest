@@ -1,0 +1,8 @@
+{
+  "name": "DramaNest",
+  "description": "Discover dramas. Explore stories. Ask AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
